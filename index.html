@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Eco<span>Agro</span></div>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#praticas">Práticas</a>
+            <a href="#simulador">Simulador</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Cultivando o Futuro</h1>
+            <p>A agricultura sustentável equilibra a produção de alimentos com a preservação do nosso planeta.</p>
+            <a href="#praticas" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container">
+        <h2>O que é Agricultura Sustentável?</h2>
+        <p>É um modelo de produção que garante as necessidades alimentares do presente sem comprometer as gerações futuras. Baseia-se em três pilares principais: viabilidade econômica, justiça social e preservação ambiental.</p>
+    </section>
+
+    <section id="praticas" class="bg-light">
+        <div class="container">
+            <h2 class="text-center">Pilares Sustentáveis</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Rotação de Culturas</h3>
+                    <p>Alternar as espécies plantadas na mesma área ajuda a manter os nutrientes do solo e reduz pragas sem o uso excessivo de químicos.</p>
+                </div>
+                <div class="card">
+                    <h3>Uso Eficiente da Água</h3>
+                    <p>Técnicas como o gotejamento direcionam a água direto à raiz da planta, evitando o desperdício desse recurso vital.</p>
+                </div>
+                <div class="card">
+                    <h3>Energias Renováveis</h3>
+                    <p>A integração de painéis solares e biomassa no campo reduz a pegada de carbono das propriedades rurais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulador" class="container">
+        <h2>Simulador de Impacto Ambiental</h2>
+        <p>Escolha uma prática agrícola abaixo para ver a estimativa de redução no impacto ambiental da sua fazenda teórica:</p>
+        
+        <div class="simulador-box">
+            <select id="pratica-select">
+                <option value="nenhuma">Selecione uma prática...</option>
+                <option value="gotejamento">Irrigação por Gotejamento</option>
+                <option value="organico">Adubação Orgânica</option>
+                <option value="solar">Uso de Energia Solar</option>
+            </select>
+            <button onclick="calcularImpacto()">Simular Impacto</button>
+        </div>
+
+        <div id="resultado" class="resultado-box hidden">
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro. Desenvolvido para um futuro mais verde.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
